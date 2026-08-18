@@ -8,8 +8,8 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || process.env.URL || "http://l
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: { default: "TallyTrip — Travel together. Settle simply.", template: "%s · TallyTrip" },
-  description: "Track shared trip expenses, split bills fairly, keep receipts, and settle up without awkward maths.",
+  title: { default: "TallyTrip — Good trips. Zero money drama.", template: "%s · TallyTrip" },
+  description: "Capture shared trip expenses, split every payment fairly, keep the receipts, and find the simplest way back to even.",
   applicationName: "TallyTrip",
   manifest: "/manifest.webmanifest",
   appleWebApp: { capable: true, statusBarStyle: "black-translucent", title: "TallyTrip" },
@@ -21,14 +21,14 @@ export const metadata: Metadata = {
     apple: "/apple-touch-icon.png",
   },
   openGraph: {
-    title: "TallyTrip — Travel together. Settle simply.",
-    description: "Shared trip expenses, receipt capture, fair splits, and simple settlements.",
-    images: [{ url: "/og.png", width: 1536, height: 1024, alt: "TallyTrip travel expense app" }],
+    title: "TallyTrip — Good trips. Zero money drama.",
+    description: "Travel together, settle simply. Shared expenses, clear splits, saved receipts, and fewer repayments.",
+    images: [{ url: "/og.png", width: 1200, height: 630, alt: "TallyTrip shared travel expense app" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "TallyTrip — Travel together. Settle simply.",
-    description: "Shared trip expenses, receipt capture, fair splits, and simple settlements.",
+    title: "TallyTrip — Good trips. Zero money drama.",
+    description: "Travel together, settle simply. Shared expenses, clear splits, saved receipts, and fewer repayments.",
     images: ["/og.png"],
   },
 };
